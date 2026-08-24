@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+heron.db
+.env
+.env.*
+device-secrets/
+*.log
